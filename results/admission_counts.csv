@@ -1,0 +1,10 @@
+admission_group,admission_type,n,deaths
+Emergency/urgent,EW EMER.,6441,762
+Observation,OBSERVATION ADMIT,2104,232
+Surgical/elective,SURGICAL SAME DAY ADMISSION,2406,44
+Emergency/urgent,URGENT,1228,154
+Surgical/elective,ELECTIVE,694,25
+Emergency/urgent,DIRECT EMER.,740,102
+Observation,EU OBSERVATION,83,7
+Observation,DIRECT OBSERVATION,39,4
+Observation,AMBULATORY OBSERVATION,9,0

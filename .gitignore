@@ -1,0 +1,10 @@
+# Raw MIMIC-IV data (PhysioNet credentialed; never commit) and ricu imports
+data/
+# Project-local R library and pinned package tarballs, both built by R/setup.R
+.R-library/
+# Local credential loaders and editor/OS files
+.physionet-env.sh
+.Rhistory
+.DS_Store
+# Agent/editor scratch directories
+.claude/

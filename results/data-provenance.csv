@@ -1,0 +1,6 @@
+"source","table","file","sha256","bytes"
+"https://physionet.org/files/mimiciv/2.2","admissions","hosp/admissions.csv.gz","a68685e2ce8742eb98ed9ed20c9f40a4f97549bbc27f330e2131a5aed37142a1",15516088
+"https://physionet.org/files/mimiciv/2.2","patients","hosp/patients.csv.gz","067cb98b9e8ce510781f3da69efff5f02b5a98d47d3431fe8784a9ea55aad5f3",2312631
+"https://physionet.org/files/mimiciv/2.2","icustays","icu/icustays.csv.gz","b7d37536d4ce6f68feb3c5a89068bec34c5f03a573162df02bd57aec53b87c7d",2614571
+"https://physionet.org/files/mimiciv/2.2","omr","hosp/omr.csv.gz","155c3c533debf42834a4b5d8ee9443952b3d4f7c87200c06517d5083ceb636ae",36124944
+"https://physionet.org/files/mimiciv/2.2","diagnoses_icd","hosp/diagnoses_icd.csv.gz","4e54d1a43f685ecca4d53577b006a49f85d9be3c51b56a7c8cb77851c7b3ca8d",25070720
